@@ -7,4 +7,4 @@
 
 (defn -main
   []
-  (println "This namespace is reserved for lein REPL."))
+  (println "This namespace is reserved for the REPL."))

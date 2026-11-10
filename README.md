@@ -6,18 +6,16 @@ Some commonly used examples for Clojure parallel data processing framework [Cloj
 
 The example codes are stored in `src/clojask_examples`.
 
-Change the value of `:main` in `project.clj` to the corresponding namespace of the example you want to run.
-
-Run the example using 
+Run an example by giving its namespace to the Clojure CLI:
 
 ```bash
-lein run
+clojure -M -m clojask-examples.basic-tutorial
 ```
 
 To run every example and check its outputs, use
 
 ```bash
-lein test
+clojure -X:test
 ```
 
 ### List of Examples
