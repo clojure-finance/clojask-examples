@@ -1,6 +1,6 @@
 {:paths ["src"]
  :deps {org.clojure/clojure {:mvn/version "1.12.6"}
-        com.github.clojure-finance/clojask {:mvn/version "2.1.4"}
+        com.github.clojure-finance/clojask {:mvn/version "2.1.5"}
         com.github.clojure-finance/clojask-io {:mvn/version "1.0.8"}
         techascent/tech.ml.dataset {:mvn/version "6.103"}}
  ;; Run one example, e.g.: clojure -M -m clojask-examples.basic-tutorial
