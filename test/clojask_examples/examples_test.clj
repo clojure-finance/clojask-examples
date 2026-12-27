@@ -45,7 +45,18 @@
            {"Department" "12" "max(UpdateDate)" "2020/12/05" "sum(Salary)" "1900"}
            {"Department" "13" "max(UpdateDate)" "2020/12/03" "sum(Salary)" "800"}
            {"Department" "21" "max(UpdateDate)" "2020/12/05" "sum(Salary)" "700"}}
-         (set (as-maps "outputs/gb-agg.csv")))))
+         (set (as-maps "outputs/gb-agg.csv"))))
+  (testing "running aggregates"
+    (is (= [["Department" "mean(Salary)" "spread(Salary)"]
+            ["11" "16966.66666666667" "49700"]
+            ["12" "950.0" "100"]
+            ["13" "800.0" "0"]
+            ["21" "700.0" "0"]]
+           (read-rows "outputs/gb-running.csv"))))
+  (testing "the whole dataframe, with a function of either namespace"
+    (is (= [["max(UpdateDate)" "min(UpdateDate)" "mean(Salary)"]
+            ["2020/12/12" "2020/11/26" "7757.142857142857"]]
+           (read-rows "outputs/agg.csv")))))
 
 (deftest ordinary-join
   (run-example ordinary-join/-main)

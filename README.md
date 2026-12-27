@@ -27,7 +27,7 @@ clojure -X:test
 
 - [Groupby Aggregate](src/clojask_examples/groupby_aggregate.clj)
 
-  Group-by, then aggregate v.s. direct aggregate.
+  Group-by, then aggregate v.s. direct aggregate. Also an aggregate of your own that keeps a running value per group and no rows (`running-aggregate`).
 
 - [Join](src/clojask_examples/ordinary_join.clj)
 
